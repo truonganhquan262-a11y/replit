@@ -1,0 +1,55 @@
+Tạo ứng dụng du lịch thông minh tích hợp Google Maps và AI. Ứng dụng này sẽ giúp người dùng tìm kiếm các địa điểm như quán ăn, tạp hóa, khách sạn chất lượng cao gần nhất theo vị trí của họ. Các tính năng cần có bao gồm:
+
+Google Maps Integration:
+
+Hiển thị bản đồ Google Maps với khả năng điều hướng và định vị vị trí người dùng.
+
+Địa điểm trên bản đồ chỉ hiển thị các quán ăn, tạp hóa, khách sạn cao cấp, không bao gồm những địa điểm khác.
+
+AI-powered Recommendation Engine:
+
+Tích hợp AI để gợi ý các địa điểm dựa trên sở thích của người dùng (về ẩm thực, mua sắm hoặc nghỉ dưỡng).
+
+Sử dụng AI để phân tích các đánh giá từ người dùng và xếp hạng các địa điểm dựa trên chất lượng, độ phổ biến và sự gần gũi với vị trí người dùng.
+
+Custom Filters for Quality Locations:
+
+Cho phép người dùng lọc các địa điểm chỉ hiển thị quán ăn ngon, tạp hóa tốt và khách sạn sang trọng, với các chỉ số như xếp hạng cao, giá cả hợp lý và dịch vụ tốt.
+
+Đảm bảo ứng dụng chỉ hiển thị những địa điểm được đánh giá tốt từ các nguồn đáng tin cậy (Google Reviews, Yelp, v.v.).
+
+Proximity-based Search:
+
+Tự động tìm và gợi ý các địa điểm gần nhất với vị trí của người dùng, sử dụng tính năng định vị GPS chính xác.
+
+Cho phép người dùng tìm kiếm theo khoảng cách (ví dụ: "tìm quán ăn trong bán kính 1km").
+
+User Reviews and Ratings:
+
+Cho phép người dùng xem và đánh giá các địa điểm sau khi trải nghiệm.
+
+Hệ thống đánh giá sẽ giúp lọc ra những địa điểm chất lượng cao nhất.
+
+Interactive UI/UX:
+
+Giao diện thân thiện, dễ sử dụng, cho phép người dùng dễ dàng tìm kiếm và điều hướng qua bản đồ.
+
+Hỗ trợ hình ảnh và mô tả chi tiết về từng địa điểm để người dùng có thể dễ dàng lựa chọn.
+
+AI-based Personalization:
+
+AI sẽ học thói quen và sở thích của người dùng qua thời gian, từ đó đưa ra các gợi ý cá nhân hóa, ví dụ như quán ăn yêu thích, các khách sạn trong tầm giá của người dùng, hay các tạp hóa gần đó với ưu đãi đặc biệt.
+
+Social Integration:
+
+Cho phép người dùng chia sẻ địa điểm yêu thích với bạn bè và người thân qua các nền tảng mạng xã hội (Facebook, Instagram, v.v.).
+
+Yêu cầu kỹ thuật:
+
+Google Maps API cho tích hợp bản đồ và địa điểm.
+
+Machine Learning Models để phân tích sở thích người dùng và tạo ra các gợi ý cá nhân hóa.
+
+Frontend với React Native hoặc Flutter để ứng dụng hoạt động trên cả Android và iOS.
+
+Backend có thể dùng Node.js hoặc Python (Django, Flask) để xử lý các yêu cầu từ người dùng và quản lý dữ liệu.
